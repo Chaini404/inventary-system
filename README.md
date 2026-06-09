@@ -1,36 +1,144 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Inventory Management System - Frontend
+
+Modern inventory management system frontend built with Next.js and TypeScript.
+
+## Overview
+
+This project is the frontend application for an inventory and warehouse management system. It provides a responsive and modern user interface for managing products, inventory movements, suppliers, users, and operational reports.
+
+The frontend communicates with a Spring Boot REST API and supports real-time updates through WebSockets.
+
+## Features
+
+* User authentication and authorization
+* Dashboard with inventory metrics
+* Product management
+* Category management
+* Supplier management
+* Inventory entries and exits
+* Stock monitoring
+* Inventory movement history
+* Search and filtering
+* Responsive design
+* Real-time notifications with WebSockets
+* Form validation
+* Protected routes
+* REST API integration
+
+## Technology Stack
+
+### Frontend
+
+* Next.js
+* React
+* TypeScript
+* Tailwind CSS
+
+### Routing
+
+* Next.js App Router
+* Dynamic Routes
+* Route Groups
+* Layouts
+
+### State Management
+
+* React Context API
+* Custom Hooks
+
+### Data Handling
+
+* Fetch API
+* JSON Serialization / Deserialization
+* DTO Mapping
+* API Service Layer
+
+### Authentication
+
+* JWT Authentication
+* Protected Routes
+* Role-Based Access Control (RBAC)
+
+### Real-Time Communication
+
+* WebSocket Client
+* Real-Time Notifications
+* Live Inventory Updates
+
+### Backend
+
+Separate repository:
+
+* Spring Boot
+* Spring Security
+* Spring Data JPA
+* MySQL
+* JWT Authentication
+* REST API
+
+## Project Structure
+
+```text
+src/
+│
+├── app/
+├── components/
+├── features/
+│   ├── products/
+│   ├── inventory/
+│   ├── suppliers/
+│   ├── users/
+│   └── dashboard/
+│
+├── services/
+├── hooks/
+├── lib/
+├── types/
+├── utils/
+└── middleware/
+```
 
 ## Getting Started
 
-First, run the development server:
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Environment Variables
 
-## Learn More
+Create a `.env.local` file:
 
-To learn more about Next.js, take a look at the following resources:
+```env
+NEXT_PUBLIC_API_URL=http://localhost:8080/api
+NEXT_PUBLIC_WS_URL=ws://localhost:8080/ws
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Development Roadmap
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+* Authentication Module
+* Dashboard Module
+* Product Management
+* Supplier Management
+* Inventory Management
+* Reporting Module
+* Real-Time Notifications
+* Audit Logs
+* Deployment
 
-## Deploy on Vercel
+## Author
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Developed by Chaini404.
